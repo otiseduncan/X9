@@ -1,0 +1,13 @@
+.env
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+node_modules/
+dist/
+coverage/
+playwright-report/
+test-results/
+runtime/*.db
+runtime/*.jsonl
+runtime/approvals/*.json
+!runtime/self_build_smoke/

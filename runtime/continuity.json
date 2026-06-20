@@ -1,0 +1,14 @@
+{
+  "project_state": {
+    "value": "XV9 daily assistant cutover",
+    "updated_at": "2026-06-19T09:10:07.850677+00:00"
+  },
+  "next_step": {
+    "value": "validate typed and voice chat",
+    "updated_at": "2026-06-19T09:10:07.883524+00:00"
+  },
+  "blocker": {
+    "value": "no blocker right now",
+    "updated_at": "2026-06-19T09:10:07.912394+00:00"
+  }
+}

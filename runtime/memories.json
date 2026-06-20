@@ -1,0 +1,80 @@
+[
+  {
+    "id": "mem-1",
+    "text": "I prefer direct answers",
+    "status": "deleted",
+    "created_at": "2026-06-19T09:01:26.132004+00:00"
+  },
+  {
+    "id": "mem-2",
+    "text": "I prefer direct answers",
+    "status": "deleted",
+    "created_at": "2026-06-19T09:02:04.154281+00:00"
+  },
+  {
+    "id": "mem-3",
+    "text": "I prefer direct answers",
+    "status": "deleted",
+    "created_at": "2026-06-19T09:03:13.269765+00:00"
+  },
+  {
+    "id": "mem-4",
+    "text": "I prefer direct answers",
+    "status": "deleted",
+    "created_at": "2026-06-19T09:03:19.658644+00:00"
+  },
+  {
+    "id": "mem-5",
+    "text": "I prefer direct answers",
+    "status": "deleted",
+    "created_at": "2026-06-19T09:03:35.371035+00:00"
+  },
+  {
+    "id": "mem-6",
+    "text": "I prefer direct answers",
+    "status": "deleted",
+    "created_at": "2026-06-19T09:03:48.215792+00:00"
+  },
+  {
+    "id": "mem-7",
+    "text": "I prefer direct answers",
+    "status": "deleted",
+    "created_at": "2026-06-19T09:07:06.105751+00:00"
+  },
+  {
+    "id": "mem-8",
+    "text": "I prefer direct answers",
+    "status": "deleted",
+    "created_at": "2026-06-19T09:08:05.944423+00:00"
+  },
+  {
+    "id": "mem-9",
+    "text": "I prefer direct answers",
+    "status": "deleted",
+    "created_at": "2026-06-19T09:08:12.489909+00:00"
+  },
+  {
+    "id": "mem-10",
+    "text": "I prefer direct answers",
+    "status": "deleted",
+    "created_at": "2026-06-19T09:08:55.743349+00:00"
+  },
+  {
+    "id": "mem-11",
+    "text": "I prefer direct answers",
+    "status": "deleted",
+    "created_at": "2026-06-19T09:09:53.907766+00:00"
+  },
+  {
+    "id": "mem-12",
+    "text": "I prefer direct answers",
+    "status": "deleted",
+    "created_at": "2026-06-19T09:09:59.086054+00:00"
+  },
+  {
+    "id": "mem-13",
+    "text": "I prefer direct answers",
+    "status": "deleted",
+    "created_at": "2026-06-19T09:10:08.024547+00:00"
+  }
+]

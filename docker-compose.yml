@@ -1,0 +1,71 @@
+services:
+  x9-api:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    environment:
+      X9_ROOT: /workspace
+      OLLAMA_BASE_URL: http://host.docker.internal:11434
+      X9_GITHUB_REPO: https://github.com/otiseduncan/X9
+    volumes:
+      - ./:/workspace
+    ports:
+      - "9099:9099"
+
+  x9-web:
+    build:
+      context: .
+      dockerfile: frontend/Dockerfile
+    environment:
+      VITE_API_BASE: ""
+      VITE_PROXY_API: http://x9-api:9099
+    volumes:
+      - ./frontend:/app
+      - /app/node_modules
+    ports:
+      - "5179:5179"
+    depends_on:
+      - x9-api
+
+  api-tests:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    command: pytest -q
+    environment:
+      X9_ROOT: /workspace
+      X9_TEST_MODE: "1"
+    volumes:
+      - ./:/workspace
+
+  web-tests:
+    build:
+      context: .
+      dockerfile: frontend/Dockerfile
+    command: npm test -- --run
+    environment:
+      VITE_API_BASE: ""
+    volumes:
+      - ./frontend:/app
+      - /app/node_modules
+
+  architecture-guard:
+    image: node:22-alpine
+    working_dir: /workspace
+    volumes:
+      - ./:/workspace
+    command: node scripts/architecture-guard.mjs
+
+  e2e-tests:
+    build:
+      context: .
+      dockerfile: frontend/Dockerfile
+    command: npm run e2e
+    environment:
+      VITE_API_BASE: ""
+      E2E_BASE_URL: http://x9-web:5179
+    volumes:
+      - ./frontend:/app
+      - /app/node_modules
+    depends_on:
+      - x9-api
